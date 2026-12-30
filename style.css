@@ -12,3 +12,11 @@ main{
     box-shadow: 3px 3px 5px #000;
     padding: 10px;
 }
+h1{
+    font-size: 2em;
+    color: #2c0997;
+}
+h2{
+    font-size: 1.5em;
+    color: #2c0997;
+}
